@@ -272,7 +272,7 @@ export default function Home() {
           <div>
             <div className="aspect-[16/9] bg-secondary">
               <img
-                src="/images/house-plan.jpg"
+                src="/images/house-plan2.jpg"
                 alt="Floor plan showing spatial layout"
                 className="w-full h-full object-cover"
               />
