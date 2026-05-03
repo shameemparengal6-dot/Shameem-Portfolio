@@ -155,7 +155,7 @@ export default function Home() {
             <div>
               <div className="aspect-square bg-secondary">
                 <img
-                  src="/images/disassembly-components.jpg"
+                  src="/images/disassembly-components2.jpg"
                   alt="Components laid out"
                   className="w-full h-full object-cover"
                 />
