@@ -270,7 +270,13 @@ export default function Home() {
 
           {/* Floor Plan */}
           <div>
-            <div className="aspect-[16/9] bg-secondary" />
+            <div className="aspect-[16/9] bg-secondary">
+              <img
+                src="/images/house-plan.jpg"
+                alt="Floor plan showing spatial layout"
+                className="w-full h-full object-cover"
+              />
+            </div>
             <p className="text-sm text-muted-foreground mt-3">Floor plan showing spatial layout</p>
           </div>
         </div>
