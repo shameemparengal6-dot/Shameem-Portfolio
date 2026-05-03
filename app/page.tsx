@@ -176,11 +176,11 @@ export default function Home() {
 
           {/* Final Artwork */}
           <div>
-            <div className="aspect-[16/9] bg-secondary">
+            <div>
               <img
                 src="/images/disassembly-final.jpg"
                 alt="The final piece: components mounted and framed as art"
-                className="w-full h-full object-cover"
+                className="w-full h-auto"
               />
             </div>
             <p className="text-sm text-muted-foreground mt-3">The final piece: components mounted and framed as art</p>
