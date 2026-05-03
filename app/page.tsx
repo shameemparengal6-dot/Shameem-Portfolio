@@ -153,11 +153,11 @@ export default function Home() {
           {/* Disassembly Process Images */}
           <div className="grid md:grid-cols-2 gap-6 mb-8">
             <div>
-              <div className="aspect-square bg-secondary">
+              <div className="aspect-square bg-black">
                 <img
                   src="/images/disassembly-components2.jpg"
                   alt="Components laid out"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <p className="text-sm text-muted-foreground mt-3">Components carefully extracted and organized</p>
