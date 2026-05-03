@@ -259,7 +259,11 @@ export default function Home() {
               <p className="text-sm text-muted-foreground mt-3">Living space interior</p>
             </div>
             <div>
-              <div className="aspect-[4/3] bg-secondary" />
+              <img
+                src="/images/house-interior-2.jpg"
+                alt="Side view showing material palette"
+                className="w-full h-auto"
+              />
               <p className="text-sm text-muted-foreground mt-3">Side view showing material palette</p>
             </div>
           </div>
