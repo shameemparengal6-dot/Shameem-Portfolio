@@ -203,7 +203,13 @@ export default function Home() {
 
           {/* Main Render */}
           <div className="mb-8">
-            <div className="aspect-[16/9] bg-secondary" />
+            <div className="aspect-[16/9] bg-secondary">
+              <img
+                src="/images/house-design-1.jpg"
+                alt="SketchUp house design front elevation"
+                className="w-full h-full object-contain"
+              />
+            </div>
             <p className="text-sm text-muted-foreground mt-3">Front elevation view</p>
           </div>
 
