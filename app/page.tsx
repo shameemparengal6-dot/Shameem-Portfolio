@@ -470,12 +470,12 @@ export default function Home() {
               <div className="flex items-center justify-between border-b border-border pb-4">
                 <span className="text-muted-foreground">Instagram</span>
                 <a
-                  href="https://instagram.com/s.h"
+                  href="https://instagram.com/shameem.ig_"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 hover:text-muted-foreground transition-colors"
                 >
-                  @s.h
+                  @shameem.ig_
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
               </div>
@@ -505,7 +505,7 @@ export default function Home() {
             <a href="mailto:shameemparengal6@gmail.com" className="hover:text-foreground transition-colors">
               <Mail className="w-4 h-4" />
             </a>
-            <a href="https://instagram.com/s.h" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">
+            <a href="https://instagram.com/shameem.ig_" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">
               <Instagram className="w-4 h-4" />
             </a>
             <a href="https://linkedin.com/in/shameemparengal" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">
