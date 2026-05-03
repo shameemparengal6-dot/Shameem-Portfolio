@@ -122,7 +122,7 @@ export default function Home() {
           <div className="mb-8">
             <div className="aspect-[16/9] bg-secondary">
               <img
-                src="/images/disassembly-1.jpg"
+                src="/images/disassembly-hero.jpg"
                 alt="iPhone 4S - Original device"
                 className="w-full h-full object-cover"
               />
