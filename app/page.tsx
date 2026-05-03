@@ -251,7 +251,13 @@ export default function Home() {
           {/* Additional Views */}
           <div className="grid md:grid-cols-2 gap-6 mb-8">
             <div>
-              <div className="aspect-[4/3] bg-secondary" />
+              <div className="aspect-[4/3] bg-secondary">
+                <img
+                  src="/images/house-interior-1.jpg"
+                  alt="Living space interior"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <p className="text-sm text-muted-foreground mt-3">Living space interior</p>
             </div>
             <div>
