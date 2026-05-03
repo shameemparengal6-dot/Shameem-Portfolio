@@ -1,6 +1,5 @@
 "use client"
 
-import { motion } from "framer-motion"
 import { ArrowUpRight, Mail, Instagram, Linkedin } from "lucide-react"
 
 const skills = ["Product Design", "Visual Design", "Sketching", "Illustration", "UI/UX", "Research"]
@@ -27,31 +26,21 @@ export default function Home() {
       {/* Hero */}
       <section className="pt-32 pb-24 px-6">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             <p className="text-sm text-muted-foreground mb-6">Hello</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl leading-relaxed max-w-3xl text-balance">
               {"I'm"} an aspiring designer driven by curiosity and hands-on creativity. 
               I find beauty in everyday objects and believe understanding how things work 
               leads to more thoughtful designs.
             </h1>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* About */}
       <section id="about" className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="grid md:grid-cols-2 gap-16"
-          >
+          <div className="grid md:grid-cols-2 gap-16">
             <div>
               <div className="aspect-[3/4] bg-secondary mb-6">
                 <img
@@ -104,7 +93,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -118,12 +107,7 @@ export default function Home() {
       {/* Project 1: Disassembly */}
       <section className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             {/* Project Header */}
             <div className="mb-16">
               <div className="flex items-start justify-between mb-4">
@@ -185,19 +169,14 @@ export default function Home() {
               </div>
               <p className="text-sm text-muted-foreground mt-3">Components carefully extracted and organized</p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Project 2: SketchUp House Design */}
       <section className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             {/* Project Header */}
             <div className="mb-16">
               <div className="flex items-start justify-between mb-4">
@@ -214,7 +193,6 @@ export default function Home() {
                 A residential house concept designed and modeled in SketchUp, exploring spatial relationships and architectural form.
               </p>
             </div>
-
 
             {/* Software Used */}
             <div className="mb-12">
@@ -244,20 +222,14 @@ export default function Home() {
                 </p>
               </div>
             </div>
-
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Project 3: Character Doodles */}
       <section className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             {/* Project Header */}
             <div className="mb-16">
               <div className="flex items-start justify-between mb-4">
@@ -294,19 +266,14 @@ export default function Home() {
                 of thinking visually and exploring ideas without constraints.
               </p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Project 4: Live Sketching */}
       <section className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             {/* Project Header */}
             <div className="mb-16">
               <div className="flex items-start justify-between mb-4">
@@ -347,20 +314,14 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground mt-3">Traditional architecture study</p>
               </div>
             </div>
-
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Project 5: Pencil Studies */}
       <section className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             {/* Project Header */}
             <div className="mb-16">
               <div className="flex items-start justify-between mb-4">
@@ -401,20 +362,14 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground mt-3">Cat portrait study</p>
               </div>
             </div>
-
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Project 6: Random Thoughts */}
       <section className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             {/* Project Header */}
             <div className="mb-16">
               <div className="flex items-start justify-between mb-4">
@@ -443,19 +398,14 @@ export default function Home() {
               </div>
               <p className="text-sm text-muted-foreground mt-3">View from above</p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Contact */}
       <section id="contact" className="py-20 px-6 border-t border-border">
         <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
+          <div>
             <p className="text-sm text-muted-foreground mb-6">Contact</p>
             <h2 className="text-2xl md:text-3xl max-w-xl mb-8">
               If you{"'"}d like to discuss a project or just say hi, {"I'm"} always open to chat.
@@ -499,7 +449,7 @@ export default function Home() {
                 </a>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
