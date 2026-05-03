@@ -163,7 +163,13 @@ export default function Home() {
               <p className="text-sm text-muted-foreground mt-3">Components carefully extracted and organized</p>
             </div>
             <div>
-              <div className="aspect-square bg-secondary" />
+              <div className="aspect-square bg-white">
+                <img
+                  src="/images/disassembly-insights.jpg"
+                  alt="Disassembly insights"
+                  className="w-full h-full object-contain"
+                />
+              </div>
               <p className="text-sm text-muted-foreground mt-3">The meticulous disassembly process</p>
             </div>
           </div>
