@@ -175,31 +175,15 @@ export default function Home() {
             </div>
 
             {/* Disassembly Process Images */}
-            <div className="grid md:grid-cols-2 gap-6 mb-8">
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <img
-                    src="/images/disassembly-2.jpg"
-                    alt="Components laid out"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <p className="text-sm text-muted-foreground mt-3">Components carefully extracted and organized</p>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Disassembly process image</span>
-                </div>
-                <p className="text-sm text-muted-foreground mt-3">The meticulous disassembly process</p>
-              </div>
-            </div>
-
-            {/* Final Artwork */}
             <div>
-              <div className="aspect-[16/9] bg-secondary flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">Final framed artwork image</span>
+              <div className="aspect-square bg-secondary flex items-center justify-center">
+                <img
+                  src="/images/disassembly-2.jpg"
+                  alt="Components laid out"
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <p className="text-sm text-muted-foreground mt-3">The final piece: components mounted and framed as art</p>
+              <p className="text-sm text-muted-foreground mt-3">Components carefully extracted and organized</p>
             </div>
           </motion.div>
         </div>
@@ -231,13 +215,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Main Render */}
-            <div className="mb-8">
-              <div className="aspect-[16/9] bg-secondary flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">House exterior render - Main view</span>
-              </div>
-              <p className="text-sm text-muted-foreground mt-3">Front elevation view</p>
-            </div>
 
             {/* Software Used */}
             <div className="mb-12">
@@ -268,29 +245,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Additional Views */}
-            <div className="grid md:grid-cols-2 gap-6 mb-8">
-              <div>
-                <div className="aspect-[4/3] bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Interior view</span>
-                </div>
-                <p className="text-sm text-muted-foreground mt-3">Living space interior</p>
-              </div>
-              <div>
-                <div className="aspect-[4/3] bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Side elevation</span>
-                </div>
-                <p className="text-sm text-muted-foreground mt-3">Side view showing material palette</p>
-              </div>
-            </div>
-
-            {/* Floor Plan */}
-            <div>
-              <div className="aspect-[16/9] bg-secondary flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">Floor plan / Top view</span>
-              </div>
-              <p className="text-sm text-muted-foreground mt-3">Floor plan showing spatial layout</p>
-            </div>
           </motion.div>
         </div>
       </section>
@@ -322,25 +276,13 @@ export default function Home() {
             </div>
 
             {/* Doodle Images */}
-            <div className="grid md:grid-cols-3 gap-6 mb-8">
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <img
-                    src="/images/doodles-1.jpg"
-                    alt="Character doodles collection"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Doodle image 2</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Doodle image 3</span>
-                </div>
+            <div className="mb-8">
+              <div className="aspect-square bg-secondary max-w-lg">
+                <img
+                  src="/images/doodles-1.jpg"
+                  alt="Character doodles collection"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
 
@@ -406,23 +348,6 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6">
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Sketch image 3</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Sketch image 4</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Sketch image 5</span>
-                </div>
-              </div>
-            </div>
           </motion.div>
         </div>
       </section>
@@ -477,23 +402,6 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6">
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Pencil study 3</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Pencil study 4</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Pencil study 5</span>
-                </div>
-              </div>
-            </div>
           </motion.div>
         </div>
       </section>
@@ -525,45 +433,15 @@ export default function Home() {
             </div>
 
             {/* Random Thoughts Images */}
-            <div className="grid md:grid-cols-2 gap-6 mb-8">
-              <div>
-                <div className="aspect-[4/3] bg-secondary flex items-center justify-center">
-                  <img
-                    src="/images/random-thoughts.jpg"
-                    alt="Airplane window sketch"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <p className="text-sm text-muted-foreground mt-3">View from above</p>
+            <div className="mb-8">
+              <div className="aspect-[4/3] bg-secondary max-w-2xl">
+                <img
+                  src="/images/random-thoughts.jpg"
+                  alt="Airplane window sketch"
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <div>
-                <div className="aspect-[4/3] bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Random thought 2</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="grid md:grid-cols-4 gap-6">
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Thought 3</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Thought 4</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Thought 5</span>
-                </div>
-              </div>
-              <div>
-                <div className="aspect-square bg-secondary flex items-center justify-center">
-                  <span className="text-muted-foreground text-sm">Thought 6</span>
-                </div>
-              </div>
+              <p className="text-sm text-muted-foreground mt-3">View from above</p>
             </div>
           </motion.div>
         </div>
